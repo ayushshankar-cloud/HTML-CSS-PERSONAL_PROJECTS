@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAULT | Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header>
+        <div class="logo">VAULT<span>.</span></div>
+
+        <nav>
+            <a href="#overview" class="active">Overview</a>
+            <a href="#transactions">Transactions</a>
+            <a href="#analytics">Analytics</a>
+            <a href="#savings">Savings</a>
+        </nav>
+
+        <div class="header-right">
+            <span class="notification">♧</span>
+            <div class="user">
+                <div class="avatar">A</div>
+                <span>Ash Walker</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main>
+
+        <!-- Welcome -->
+        <section class="welcome" id="overview">
+            <div>
+                <p class="date">MONDAY, DECEMBER 25, 2026</p>
+                <h1>Good evening, Ash.</h1>
+                <p class="subtext">Here's your financial overview.</p>
+            </div>
+
+            <button class="transfer-btn">↗ Transfer Money</button>
+        </section>
+
+        <!-- Balance Overview -->
+        <section class="balance-section">
+
+            <div class="balance-card">
+                <div class="balance-top">
+                    <span>TOTAL ACCOUNT BALANCE</span>
+                    <span class="dots">•••</span>
+                </div>
+
+                <h2>₹2,48,650.00</h2>
+
+                <p class="growth">↗ 12.8% <span>compared to last month</span></p>
+
+                <div class="account-bottom">
+                    <span>VAULT PREMIUM ACCOUNT</span>
+                    <span>•••• 4582</span>
+                </div>
+            </div>
+
+            <div class="money-card income">
+                <div class="money-icon">↙</div>
+                <p>Total Income</p>
+                <h2>₹85,000</h2>
+                <span>+8.4% this month</span>
+            </div>
+
+            <div class="money-card expense">
+                <div class="money-icon">↗</div>
+                <p>Total Expenses</p>
+                <h2>₹32,450</h2>
+                <span>+2.1% this month</span>
+            </div>
+
+        </section>
+
+        <!-- Analytics and Spending -->
+        <section class="analytics-section" id="analytics">
+
+            <div class="spending-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Spending Overview</h2>
+                        <p>Your expenses throughout the week.</p>
+                    </div>
+
+                    <select>
+                        <option>This Week</option>
+                        <option>This Month</option>
+                        <option>This Year</option>
+                    </select>
+                </div>
+
+                <div class="chart-total">
+                    <h2>₹32,450</h2>
+                    <span>↘ 4.2% vs last month</span>
+                </div>
+
+                <div class="chart">
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 45%;"></div>
+                        <span>Mon</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 65%;"></div>
+                        <span>Tue</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 40%;"></div>
+                        <span>Wed</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar selected" style="height: 85%;"></div>
+                        <span>Thu</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 55%;"></div>
+                        <span>Fri</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 70%;"></div>
+                        <span>Sat</span>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="chart-bar" style="height: 30%;"></div>
+                        <span>Sun</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spending Categories -->
+            <div class="categories-card">
+                <h2>Expense Categories</h2>
+                <p>Where your money goes.</p>
+
+                <div class="category">
+                    <div class="category-info">
+                        <span><i class="dot food"></i> Food & Dining</span>
+                        <b>₹8,500</b>
+                    </div>
+                    <div class="category-bar">
+                        <div class="fill food-fill"></div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <div class="category-info">
+                        <span><i class="dot shopping"></i> Shopping</span>
+                        <b>₹7,200</b>
+                    </div>
+                    <div class="category-bar">
+                        <div class="fill shopping-fill"></div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <div class="category-info">
+                        <span><i class="dot travel"></i> Transport</span>
+                        <b>₹5,400</b>
+                    </div>
+                    <div class="category-bar">
+                        <div class="fill travel-fill"></div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <div class="category-info">
+                        <span><i class="dot bills"></i> Bills</span>
+                        <b>₹6,350</b>
+                    </div>
+                    <div class="category-bar">
+                        <div class="fill bills-fill"></div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <div class="category-info">
+                        <span><i class="dot other"></i> Others</span>
+                        <b>₹5,000</b>
+                    </div>
+                    <div class="category-bar">
+                        <div class="fill other-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Transactions -->
+        <section class="transactions" id="transactions">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Transactions</h2>
+                    <p>Track your latest financial activity.</p>
+                </div>
+
+                <a href="#transactions">View All →</a>
+            </div>
+
+            <div class="transaction-table">
+
+                <div class="table-row table-header">
+                    <span>TRANSACTION</span>
+                    <span>DATE</span>
+                    <span>CATEGORY</span>
+                    <span>AMOUNT</span>
+                    <span>STATUS</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="transaction-name">
+                        <i class="transaction-icon food-icon">☕</i>
+                        Coffee House
+                    </span>
+                    <span>25 Dec 2026</span>
+                    <span>Food</span>
+                    <b class="negative">- ₹450</b>
+                    <span class="status">Completed</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="transaction-name">
+                        <i class="transaction-icon salary-icon">↙</i>
+                        Monthly Salary
+                    </span>
+                    <span>24 Dec 2026</span>
+                    <span>Income</span>
+                    <b class="positive">+ ₹45,000</b>
+                    <span class="status">Completed</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="transaction-name">
+                        <i class="transaction-icon shopping-icon">▣</i>
+                        Amazon Purchase
+                    </span>
+                    <span>23 Dec 2026</span>
+                    <span>Shopping</span>
+                    <b class="negative">- ₹2,499</b>
+                    <span class="status">Completed</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="transaction-name">
+                        <i class="transaction-icon travel-icon">↗</i>
+                        Uber Ride
+                    </span>
+                    <span>22 Dec 2026</span>
+                    <span>Transport</span>
+                    <b class="negative">- ₹320</b>
+                    <span class="status">Completed</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Savings -->
+        <section class="savings" id="savings">
+
+            <div class="savings-text">
+                <p>SAVINGS GOAL</p>
+                <h2>Building your future, one step at a time.</h2>
+                <span>You're doing great! Keep saving towards your goal.</span>
+            </div>
+
+            <div class="savings-progress">
+                <div class="savings-number">
+                    <h2>₹71,489</h2>
+                    <span>of ₹1,00,000</span>
+                </div>
+
+                <div class="saving-bar">
+                    <div class="saving-fill"></div>
+                </div>
+
+                <p>71.4% of your goal completed</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="logo">VAULT<span>.</span></div>
+            <p>Smart money. Better decisions.</p>
+            <span>© 2026 VAULT Finance Dashboard</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
