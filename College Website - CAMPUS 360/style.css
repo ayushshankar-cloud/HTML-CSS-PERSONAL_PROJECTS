@@ -1,0 +1,444 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f8fa;
+    color: #14233c;
+}
+
+/* Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #14233c;
+}
+
+.logo span,
+footer span {
+    color: #c49a45;
+}
+
+nav a {
+    text-decoration: none;
+    color: #14233c;
+    margin: 0 13px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c49a45;
+}
+
+.nav-btn {
+    background: #14233c;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+    background: #14233c;
+    color: white;
+    padding: 80px 8% 25px;
+    position: relative;
+}
+
+.hero-content {
+    width: 48%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.tag {
+    color: #c49a45;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.about h2 span,
+.campus h2 span,
+.admission h2 span {
+    color: #c49a45;
+}
+
+.hero-text {
+    color: #d1d8e2;
+    line-height: 1.8;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #c49a45;
+    color: #14233c;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.main-btn:hover {
+    background: white;
+}
+
+.hero-image {
+    width: 48%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #526078;
+    margin-top: 65px;
+    padding-top: 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d1d8e2;
+}
+
+/* Statistics */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 45px 8%;
+    background: white;
+}
+
+.stats h2 {
+    font-size: 32px;
+    color: #14233c;
+}
+
+.stats p {
+    color: #777;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* About */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 100px 10%;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.about h2,
+.campus h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.about-content > p:not(.tag),
+.campus-text > p:not(.tag) {
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.text-btn {
+    color: #14233c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Academics */
+.academics {
+    background: #edf0f4;
+    padding: 85px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+}
+
+.section-heading h2 span {
+    color: #c49a45;
+}
+
+.section-heading > p {
+    color: #666;
+    max-width: 300px;
+    line-height: 1.7;
+}
+
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.program {
+    background: white;
+    padding: 30px 23px;
+    border-bottom: 4px solid #c49a45;
+    transition: 0.3s;
+}
+
+.program:hover {
+    transform: translateY(-8px);
+}
+
+.number {
+    color: #c49a45;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.program h3 {
+    font-size: 21px;
+    margin: 35px 0 15px;
+}
+
+.program p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+}
+
+.program a {
+    display: inline-block;
+    color: #14233c;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Campus Life */
+.campus {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 10%;
+}
+
+.campus-text {
+    width: 45%;
+}
+
+.campus-image {
+    width: 55%;
+}
+
+.campus-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Admission */
+.admission {
+    background: #14233c;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.admission h2 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.admission > p:not(.tag) {
+    color: #d1d8e2;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+    background: #0d192b;
+    color: white;
+    padding: 60px 8% 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+footer h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+footer h3 {
+    margin-bottom: 18px;
+}
+
+footer p,
+footer a {
+    color: #bdc5d1;
+    font-size: 14px;
+    line-height: 2;
+}
+
+footer a {
+    display: block;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #c49a45;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    border-top: 1px solid #344056;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        width: 100%;
+        order: 3;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        margin-top: 35px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .stats div {
+        width: 40%;
+    }
+
+    .about,
+    .campus {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-image,
+    .about-content,
+    .campus-text,
+    .campus-image {
+        width: 100%;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 15px;
+    }
+
+    .program-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .about h2,
+    .campus h2,
+    .admission h2 {
+        font-size: 32px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+}
